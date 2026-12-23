@@ -1,0 +1,21 @@
+{
+ "topic": "замените-на-длинное-случайное-имя",
+ "server": "https://ntfy.sh",
+ "phrases": [],
+ "groups": { "120363000000000000@g.us": "Работа" },
+ "test_chats": [],
+ "chats": [],
+ "alternate_chats": [],
+ "checkin_once_chats": ["Работа"],
+ "checkin_once_min": 120,
+ "same_call_min": 120,
+ "waves": 3,
+ "ring_s": 60,
+ "pause_s": 180,
+ "wake_before_min": 120,
+ "quiet_after_ack_min": 120,
+ "remote_stop": false,
+ "include_own": false,
+ "reaction_delay_ms": 0,
+ "healthcheck_url": ""
+}

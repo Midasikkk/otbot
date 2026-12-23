@@ -1,0 +1,17 @@
+# всё личное и служебное остаётся на вашем компьютере
+*.json
+!package.json
+!package-lock.json
+!alarm.example.json
+auth/
+auth_backup/
+profiles/
+msg_media/
+_upd/
+node_modules/
+*.log
+*.txt
+*.lock
+*.tmp
+*.bak*
+otbot-tray.exe
